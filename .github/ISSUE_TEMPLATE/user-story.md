@@ -1,37 +1,36 @@
 ---
 name: User story
-about: A feature, told from the point of view of the person who uses it
+about: A feature, from the point of view of the person who uses it
 title: ""
 labels: enhancement
+assignees: swbehan
 ---
 
-## Story
+**Story:** As a <role>, I want to <capability> so that <outcome>.
 
-As a <role>, I want to <capability> so that <outcome>.
+**Done when**
+- [ ] <must have>
+- [ ] <nice to have> _(nice to have)_
 
-## Context
+<details><summary>Context</summary>
 
-<Why, and why now. Link related issues, docs or decisions.>
+<Why, why now, related issues.>
 
-## Conditions of Satisfaction
-
-- <COS 1> (Essential)
-- <COS 2> (Desirable)
-- <COS 3> (Extension)
-
-## Acceptance Criteria
-
-COS: <COS 1>
+</details>
+<details><summary>Acceptance criteria</summary>
 
 **Scenario**: <name>
 - **Given** <starting state>
 - **When** <action>
-- **Then** <observable result>
+- **Then** <result>
 
-## Out of Scope
+</details>
+<details><summary>Out of scope · open questions</summary>
 
-<What this issue is not doing.>
+**Out of scope**
+- <not doing>
 
-## Open Questions
+**Open questions**
+- [ ] <needs an answer first>
 
-- [ ] <Anything that needs an answer before starting>
+</details>

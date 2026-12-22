@@ -1,18 +1,18 @@
 ---
 name: Task
-about: Work that isn't a user-facing feature or a bug, such as setup, settings or a document
+about: Setup, settings, a document, or other work that isn't a feature or a bug
 title: ""
 labels: ""
+assignees: swbehan
 ---
 
-## Outcome
+**Outcome:** <What exists when this is closed, in one sentence.>
 
-<In one sentence, what exists when this issue is closed. Describe the result, not the activity.>
+**Done when**
+- [ ] <check>
 
-## Context
+<details><summary>Context</summary>
 
-<Related issues, documents and decisions.>
+<Related issues, documents, decisions.>
 
-## Review
-
-<What a reviewer needs to check or do to confirm it's done.>
+</details>

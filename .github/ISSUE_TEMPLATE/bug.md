@@ -3,31 +3,25 @@ name: Bug report
 about: Something is broken
 title: ""
 labels: bug
+assignees: swbehan
 ---
 
-## Summary
+**Bug:** <What is broken, from a user's point of view.>
 
-<One sentence: what is broken, from a user's point of view.>
+**Expected:** <what should happen>
+**Actual:** <what happens; paste the error>
 
-## Steps to Reproduce
+<details><summary>Steps to reproduce</summary>
 
 1.
 2.
 3.
 
-## Expected
+</details>
+<details><summary>Environment · evidence</summary>
 
-<What should happen.>
+- Branch / commit:
+- Where: <local / deployed>
+- Screenshots, logs, failing test:
 
-## Actual
-
-<What happens instead. Paste the error; don't describe it.>
-
-## Environment
-
-- Branch / commit: <link>
-- Where observed: <local / deployed>
-
-## Evidence
-
-<Screenshots, log excerpt, failing test name.>
+</details>
